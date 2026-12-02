@@ -45,6 +45,8 @@ VAWM_run\
    7_push_data.bat            send the data to the private GitHub repository; steps 4-6 do it themselves at the end
                               (once per PC first: 7_push_data.bat --setup)
    Visual_AudioWM\            the scripts, the stimuli (wav), data\ output
+                              stimuli\snr3\ = the same 192 tokens already mixed at +3 dB, for listening; the
+                              experiment does not play them (it mixes fresh noise for every presentation)
    adaptiveSFT\               the model-fitting package the calibration uses
 ```
 
