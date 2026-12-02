@@ -8,4 +8,7 @@ cd /d "%~dp0Visual_AudioWM"
 set "SNR=%~1"
 if "%SNR%"=="" set /p SNR=SNR in dB (3 = the experiment's level): 
 "%PSYCHOPY_PY%" sound_perception_EN.py --axis dprime --snr %SNR% --require-headphones
+REM The session's files go to the private GitHub repository (never to this public one; push_data.py checks).
+REM If it prints NOT pushed, nothing is lost: run 7_push_data.bat later.
+"%PSYCHOPY_PY%" push_data.py
 pause

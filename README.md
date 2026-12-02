@@ -15,6 +15,13 @@ this folder used clean speech and cannot be pooled with the new ones. The mixed 
 `Visual_AudioWM\data\<id>_snr\`; delete them after copying the csv files (each can be rebuilt from the SNR and seed
 logged in its row). `3_check_everything.bat` prints the value in its group `[8]`.
 
+**After every session the data are pushed to GitHub**, to the private repository `shadowcrow0/Visual_AudioWM` and never
+to this public one. Steps 4, 4b, 4c, 5 and 6 end with `push_data.py`, which copies the new files of
+`Visual_AudioWM\data\` into a private data folder next to this one (`Visual_AudioWM_data\`) and pushes them. Read its
+last line: `pushed to …`, `nothing new`, or `NOT pushed` with the reason (then nothing is lost; run `7_push_data.bat`
+when the network or the login works). Once per PC: install git (`winget install --id Git.Git -e`) and run
+`7_push_data.bat --setup`, which opens the GitHub sign-in. Details: `RUN_ON_WINDOWS_CLI.md`, step 6b.
+
 Windows from a terminal (PowerShell, every step explicit): `RUN_ON_WINDOWS_CLI.md`. Linux: `RUN_ON_LINUX.md` (SFT) and `Visual_AudioWM/RUN_GRTv3_ON_LINUX.md` (GRT). Mac, terminal: `RUN_ON_MAC.md` (both).
 
 Copy this whole folder to the experiment PC (USB stick, OneDrive, anything). Nothing in it depends on where it
@@ -35,6 +42,8 @@ VAWM_run\
    5_run_experiment_robot.bat the same script with a simulated participant, no window    (optional self-test)
    6_run_grt.bat              the GRT experiment (GRTv3_ada_EN.py), headphones required   (per participant; no PyMC needed)
    6b_check_grt_audio.bat     self-check of the GRT sound mixing (snr_runtime.py)        (every new PC)
+   7_push_data.bat            send the data to the private GitHub repository; steps 4-6 do it themselves at the end
+                              (once per PC first: 7_push_data.bat --setup)
    Visual_AudioWM\            the scripts, the stimuli (wav), data\ output
    adaptiveSFT\               the model-fitting package the calibration uses
 ```

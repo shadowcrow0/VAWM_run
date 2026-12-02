@@ -6,3 +6,5 @@ Visual_AudioWM/audio_device.txt
 Visual_AudioWM/data/*
 !Visual_AudioWM/data/.keep
 psychopy_path.txt
+# push_data.py: where this machine keeps its private data checkout
+Visual_AudioWM/data_repo_path.txt
